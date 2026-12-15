@@ -1,12 +1,98 @@
-# Hola, soy Jairo 👋
+<a href="https://web-portal-eight-tau.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-oscuro.svg">
+    <img alt="Jairo Sierra: Full-stack, Datos e IA y QA. Construir, probar y analizar." src="assets/banner-claro.svg" width="100%">
+  </picture>
+</a>
 
-Estudiante de Ingeniería de Sistemas en la Javeriana (Bogotá). Me interesa que el software **funcione bien de verdad**, no solo en el caso feliz: probarlo, medirlo y encontrar dónde falla antes que el usuario.
+<p align="center">
+  <a href="https://web-portal-eight-tau.vercel.app"><img alt="Portafolio" src="https://img.shields.io/badge/Portafolio-web--portal-121417?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/jairo-andres31-analyst/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Hablemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <img alt="Disponible para primer rol junior" src="https://img.shields.io/badge/Disponible-primer_rol_junior-1A7F37?style=for-the-badge">
+</p>
 
----
+### Hola, soy Jairo 👋
 
-## 🏥 MEDIX · proyecto de grado (Mención de Honor)
+Estudiante de último semestre de **Ingeniería de Sistemas** en la Pontificia Universidad Javeriana (Bogotá). Busco mi primer rol junior como **desarrollador Full-Stack, QA Automation o Analista de Datos**.
 
-Asistente para agendar citas médicas **hablando**, pensado para personas a las que les cuesta usar los canales modernos para la gestión de citas. El paciente dice *"quiero una cita con medicina general o alguna especialidad"* y el sistema entiende, consulta la agenda de la IPS y la reserva, con la posibilidad de visualizar la información completa de la gestión de su cita.
+Para mí son partes de un mismo ciclo: **construir** el producto completo (base de datos, API e interfaz), **probarlo** para saber que funciona bien de verdad, no solo en el caso feliz, y **analizar** los datos para entender cómo se usa y qué mejorar. Por eso cada proyecto de abajo es una línea de metro, con su letra y su color.
+
+> 🇬🇧 *English version at the end of the page.*
+
+<br>
+
+## 🚉 Proyectos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://medix-ia-demo.vercel.app/"><img src="assets/capturas/proyecto-medix.webp" alt="Captura de la demo de Medix" width="100%"></a>
+<p><img src="assets/lineas/m.svg" height="22" alt="Línea M"> &nbsp;<b>Medix</b> · <i>trabajo de grado, Mención de Honor</i></p>
+<p>Citas médicas por voz con IA: el paciente habla con una app Android, el backend transcribe el audio, entiende qué quiere y reserva contra agendas de IPS simuladas con <b>HL7 FHIR R4</b>. Equipo de cuatro personas.</p>
+<p><sub>Kotlin · FastAPI · faster-whisper · BETO · NATS · Supabase · Next.js · Docker · pytest · Locust</sub></p>
+<p><a href="https://medix-ia-demo.vercel.app/">Probar la demo</a> · <a href="https://github.com/orgs/G11-Medix/repositories">Repositorios</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://finanzas-whatsapp-ia.onrender.com/demo"><img src="assets/capturas/proyecto-lucas.webp" alt="Captura de Lucas AI" width="100%"></a>
+<p><img src="assets/lineas/ia.svg" height="22" alt="Línea IA"> &nbsp;<b>Lucas AI · WhatsApp Finance</b></p>
+<p>Bot de WhatsApp para registrar gastos escribiendo como a un amigo: <i>«pagué 45 lucas de taxi»</i>. Entiende notas de voz y fotos de recibos, lleva presupuestos y responde dudas de finanzas citando la fuente.</p>
+<p><sub>FastAPI · LangGraph · RAG con pgvector · Gemini · MCP · n8n · pytest · Docker</sub></p>
+<p><a href="https://finanzas-whatsapp-ia.onrender.com/demo">Probar la demo</a> · <a href="https://github.com/Jairo-Andres/Lucas-ai-whatsapp-finance">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://catalogo-whatsapp-sandy.vercel.app/"><img src="assets/capturas/proyecto-mitiendaw.webp" alt="Captura de MiTiendaW" width="100%"></a>
+<p><img src="assets/lineas/bq.svg" height="22" alt="Línea BQ"> &nbsp;<b>MiTiendaW</b> · <i>full-stack</i></p>
+<p>Un emprendimiento crea su catálogo con link propio y recibe los pedidos armados en WhatsApp. Seguridad desde la base de datos: cada tienda solo ve lo suyo (RLS en todas las tablas), con 42 pruebas que intentan saltársela.</p>
+<p><sub>Next.js · TypeScript · Supabase · Tailwind · Zod · Vitest · Playwright + axe · GitHub Actions</sub></p>
+<p><a href="https://catalogo-whatsapp-sandy.vercel.app/">Abrir MiTiendaW</a> · <a href="https://github.com/Jairo-Andres/catalogo-whatsapp">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://bitajon-demo.vercel.app/"><img src="assets/capturas/proyecto-bitajon.webp" alt="Logo de Bitajón Stellar" width="100%"></a>
+<p><img src="assets/lineas/w3.svg" height="22" alt="Línea W3"> &nbsp;<b>Bitajón Stellar</b> · <i>en equipo</i></p>
+<p>Donaciones para fundaciones con trazabilidad en Stellar: el dinero queda en custodia en un contrato inteligente y se libera por hitos. Yo construí la aplicación web y su conexión con Supabase.</p>
+<p><sub>React · TypeScript · Vite · Stellar SDK · Soroban · Supabase · TanStack Query · Vercel</sub></p>
+<p><a href="https://bitajon-demo.vercel.app/">Probar la demo</a> · <a href="https://github.com/Bitajon/bitajon-stellar">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://sala-de-espera-bice.vercel.app/"><img src="assets/capturas/proyecto-sala.webp" alt="Captura de La sala de espera" width="100%"></a>
+<p><img src="assets/lineas/d.svg" height="22" alt="Línea D"> &nbsp;<b>La sala de espera</b> · <i>datos</i></p>
+<p>Dashboard de cuántos días espera un paciente por una cita médica según lo que publica cada hospital, con turnero, relojes y gráficos explorables, sin sacar conclusiones que los datos no sostienen.</p>
+<p><sub>React · Vite · Tailwind CSS · Vitest · Vercel</sub></p>
+<p><a href="https://sala-de-espera-bice.vercel.app/">Entrar a la sala</a> · <a href="https://github.com/Jairo-Andres/sala-de-espera">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://radar-gov-co.vercel.app/"><img src="assets/capturas/proyecto-radar.webp" alt="Captura del Radar .gov.co" width="100%"></a>
+<p><img src="assets/lineas/q.svg" height="22" alt="Línea Q"> &nbsp;<b>Radar .gov.co</b> · <i>QA</i></p>
+<p>Auditoría semanal y automática de 61 portales públicos colombianos: accesibilidad (WCAG 2.1 AA), móvil y rendimiento, publicada como ranking. Solo tráfico de visitante normal y respetando robots.txt.</p>
+<p><sub>Python · Playwright · axe-core · Lighthouse · pytest · GitHub Actions</sub></p>
+<p><a href="https://radar-gov-co.vercel.app/">Ver el radar</a> · <a href="https://github.com/Jairo-Andres/radar-gov-co">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://datos-abiertos-citas-api.onrender.com/docs"><img src="assets/capturas/proyecto-api.svg" alt="Ejemplo de consulta a la API de oportunidad de citas" width="100%"></a>
+<p><img src="assets/lineas/b.svg" height="22" alt="Línea B"> &nbsp;<b>API de oportunidad de citas</b> · <i>backend</i></p>
+<p>Un ETL en pandas descarga, limpia y unifica lo que varios hospitales publican en datos.gov.co (más el archivo Clicsalud 2016–2021), y una API REST lo sirve. Alimenta a La sala de espera.</p>
+<p><sub>FastAPI · PostgreSQL · Supabase · pandas · Docker · pytest · GitHub Actions · Render</sub></p>
+<p><a href="https://datos-abiertos-citas-api.onrender.com/docs">Documentación</a> · <a href="https://github.com/Jairo-Andres/datos-abiertos-citas-api">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://jairo-andres.github.io/qa-automation-portfolio/"><img src="assets/capturas/proyecto-qa-automation.webp" alt="Captura del QA Automation Portfolio" width="100%"></a>
+<p><img src="assets/lineas/q.svg" height="22" alt="Línea Q"> &nbsp;<b>QA Automation Portfolio</b></p>
+<p>Pruebas de UI (Playwright y Selenium), API (REST Assured y Postman), rendimiento (k6) y accesibilidad (axe) en GitHub Actions con reporte de Allure. Si un test falla, el pipeline crea el bug en Jira. Encontré y documenté 7 bugs.</p>
+<p><sub>Python · Playwright · pytest · Java · Selenium · REST Assured · Postman · k6 · Allure · Jira</sub></p>
+<p><a href="https://jairo-andres.github.io/qa-automation-portfolio/">Reporte de Allure</a> · <a href="https://github.com/Jairo-Andres/qa-automation-portfolio">Código</a></p>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Cómo funciona Medix por dentro</b></summary>
+<br>
 
 ```mermaid
 flowchart LR
@@ -27,60 +113,152 @@ flowchart LR
 | [portal-admin-medix](https://github.com/G11-Medix/portal-admin-medix) | Portal web para supervisar pacientes, citas e integraciones |
 | [medix-reminders-service](https://github.com/G11-Medix/medix-reminders-service) | Recordatorios de citas por SMS y notificaciones push |
 
-El proyecto incluye pruebas funcionales con pytest y colecciones de Bruno, **pruebas de carga** y mediciones de latencia del reconocimiento de voz y de precisión de la IA.
+Incluye pruebas funcionales con pytest y colecciones de Bruno, **pruebas de carga** y mediciones de latencia del reconocimiento de voz y de precisión de la IA (matriz de confusión).
+
+</details>
+
+#### Más estaciones
+
+| Línea | Proyecto | Qué es |
+|:---:|---|---|
+| <img src="assets/lineas/b.svg" height="20" alt="B"> | [**personapi-dotnet**](https://github.com/Jairo-Andres/personapi-dotnet) | API REST y vistas web en **ASP.NET Core 8** con Entity Framework Core sobre SQL Server, Swagger y Docker |
+| <img src="assets/lineas/h.svg" height="20" alt="H"> | [**ChocoByte**](https://github.com/Segunda-Hackaton-Internacional/Equipo-11-ChocoByte) | Tienda de café y cacao con trazabilidad en Solana. Segunda Hackatón Internacional, equipo de nueve; estuve en gerencia TI |
+| <img src="assets/lineas/h.svg" height="20" alt="H"> | [**TuristicApp**](https://github.com/Jairo-Andres/Entrega02_Hackaton) | App Android de turismo con Google Maps y Firebase, de mi primera hackatón |
+| <img src="assets/lineas/d.svg" height="20" alt="D"> | [**Semillero de Producción y Logística**](https://github.com/Jairo-Andres/Semillero) | Lógica de programación de la producción y análisis de resultados para apoyar decisiones de planta |
+
+<br>
+
+## 🎮 Juegos
+
+Hechos desde cero para el navegador, con la misma regla que los proyectos: pruebas automáticas, accesibilidad y planes gratis.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<p><img src="assets/lineas/f.svg" height="22" alt="Línea F"> &nbsp;<b><a href="https://atinele.vercel.app/">Atínele</a></b></p>
+<p>La palabra del día, a la colombiana: seis modos diarios (palabra, municipio con mapa del DANE, dicho, categoría, sopa de letras y crucigrama).</p>
+<p><sub>TypeScript · Vite · Vitest · Playwright + axe</sub></p>
+<p><a href="https://atinele.vercel.app/">Jugar</a> · <a href="https://github.com/Jairo-Andres/atinele">Código</a></p>
+</td>
+<td width="33%" valign="top">
+<p><img src="assets/lineas/g.svg" height="22" alt="Línea G"> &nbsp;<b><a href="https://mina-sin-fondo.vercel.app/">La mina sin fondo</a></b></p>
+<p>Excava, vende y baja más hondo: un tycoon, carreras de vagonetas y un modo versus para 2 a 4 jugadores en línea.</p>
+<p><sub>TypeScript · Phaser 4 · Supabase Realtime · Vitest + fast-check</sub></p>
+<p><a href="https://mina-sin-fondo.vercel.app/">Jugar</a> · <a href="https://github.com/Jairo-Andres/mina-sin-fondo">Código</a></p>
+</td>
+<td width="33%" valign="top">
+<p><img src="assets/lineas/3d.svg" height="22" alt="Línea 3D"> &nbsp;<b><a href="https://trailmates-beta.vercel.app/">TrailMates</a></b> <sub>beta</sub></p>
+<p>Off-road cooperativo en 3D para hasta 4 jugadores: empujar, remolcar y cruzar juntos valles, montañas y pantanos.</p>
+<p><sub>TypeScript · Three.js · Rapier (WASM) · Node + ws · Playwright</sub></p>
+<p><a href="https://trailmates-beta.vercel.app/">Probar la beta</a> · <a href="https://github.com/Jairo-Andres/trailmates">Código</a></p>
+</td>
+</tr>
+</table>
+
+<br>
+
+## 🛠️ Mi stack, por líneas
+
+<img src="assets/lineas/fs.svg" height="22" alt="FS"> &nbsp;**Full-stack**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![.NET](https://img.shields.io/badge/ASP.NET_Core_8-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B1120?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+
+<img src="assets/lineas/d.svg" height="22" alt="D"> &nbsp;**Datos e IA**
+
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel_avanzado-217346?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG_·_pgvector-4169E1?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers_(BETO)-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Whisper](https://img.shields.io/badge/faster--whisper-412991?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+
+<img src="assets/lineas/q.svg" height="22" alt="Q"> &nbsp;**QA**
+
+![Playwright](https://img.shields.io/badge/Playwright_(POM)-2EAD33?style=flat-square)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman_·_Newman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Bruno](https://img.shields.io/badge/Bruno-F4AA41?style=flat-square&logo=bruno&logoColor=black)
+![Locust](https://img.shields.io/badge/Locust-2B2B2B?style=flat-square)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
+![axe-core](https://img.shields.io/badge/axe--core-663399?style=flat-square)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=flat-square&logo=lighthouse&logoColor=white)
+![WCAG](https://img.shields.io/badge/WCAG_2.2-005A9C?style=flat-square)
+
+<img src="assets/lineas/x.svg" height="22" alt="+"> &nbsp;**Nube, DevOps y forma de trabajo**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
+![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git_con_PR_y_code_review-F05032?style=flat-square&logo=git&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum_·_Kanban-6DB33F?style=flat-square)
+
+<br>
+
+<details>
+<summary><b>🇬🇧 English version</b></summary>
+<br>
+
+### Hi, I'm Jairo 👋
+
+Final-semester **Systems Engineering** student at Pontificia Universidad Javeriana (Bogotá, Colombia), looking for my first junior role as a **Full-Stack Developer, QA Automation Engineer or Data Analyst**.
+
+To me these are one cycle: **build** the whole product (database, API and interface), **test** it to know it really works, not just on the happy path, and **analyze** the data to understand how it is used and what to improve. That is why each project below is a metro line, with its own letter and colour.
+
+| Line | Project | What it is | Links |
+|:---:|---|---|---|
+| <img src="assets/lineas/m.svg" height="20" alt="M"> | **Medix** | Voice-based medical appointments with AI: Android app, speech-to-text, intent detection and booking against simulated clinic schedules using HL7 FHIR R4. Capstone project (team of four), awarded an Honorable Mention | [Demo](https://medix-ia-demo.vercel.app/) · [Repos](https://github.com/orgs/G11-Medix/repositories) |
+| <img src="assets/lineas/ia.svg" height="20" alt="IA"> | **Lucas AI · WhatsApp Finance** | WhatsApp bot to log expenses in plain Colombian Spanish, with voice notes, receipt photos, budgets and sourced answers (LangGraph, RAG, MCP) | [Demo](https://finanzas-whatsapp-ia.onrender.com/demo) · [Code](https://github.com/Jairo-Andres/Lucas-ai-whatsapp-finance) |
+| <img src="assets/lineas/bq.svg" height="20" alt="BQ"> | **MiTiendaW** | Online catalogs that send ready-made orders to WhatsApp. Database-level security (RLS on every table) with 42 tests that try to break it | [App](https://catalogo-whatsapp-sandy.vercel.app/) · [Code](https://github.com/Jairo-Andres/catalogo-whatsapp) |
+| <img src="assets/lineas/w3.svg" height="20" alt="W3"> | **Bitajón Stellar** | Traceable donations on the Stellar blockchain, released by milestones. Team project; I built the web app and its Supabase integration | [Demo](https://bitajon-demo.vercel.app/) · [Code](https://github.com/Bitajon/bitajon-stellar) |
+| <img src="assets/lineas/d.svg" height="20" alt="D"> | **La sala de espera** | Dashboard of how many days patients wait for a medical appointment, based on what each hospital publishes | [Dashboard](https://sala-de-espera-bice.vercel.app/) · [Code](https://github.com/Jairo-Andres/sala-de-espera) |
+| <img src="assets/lineas/b.svg" height="20" alt="B"> | **Appointment wait-time API** | pandas ETL that unifies Colombian open hospital data, served by a FastAPI REST API | [Docs](https://datos-abiertos-citas-api.onrender.com/docs) · [Code](https://github.com/Jairo-Andres/datos-abiertos-citas-api) |
+| <img src="assets/lineas/q.svg" height="20" alt="Q"> | **Radar .gov.co** | Weekly automated audit of 61 Colombian public websites: accessibility, mobile and performance. Normal visitor traffic only | [Radar](https://radar-gov-co.vercel.app/) · [Code](https://github.com/Jairo-Andres/radar-gov-co) |
+| <img src="assets/lineas/q.svg" height="20" alt="Q"> | **QA Automation Portfolio** | UI, API, performance and accessibility tests in CI with Allure reports; failing tests open Jira bugs. 7 real bugs documented | [Allure](https://jairo-andres.github.io/qa-automation-portfolio/) · [Code](https://github.com/Jairo-Andres/qa-automation-portfolio) |
+| <img src="assets/lineas/b.svg" height="20" alt="B"> | **personapi-dotnet** | ASP.NET Core 8 REST API with EF Core, SQL Server, Swagger and Docker | [Code](https://github.com/Jairo-Andres/personapi-dotnet) |
+| <img src="assets/lineas/h.svg" height="20" alt="H"> | **ChocoByte** | Coffee and cocoa store with Solana traceability (hackathon, team of nine; IT management) | [Code](https://github.com/Segunda-Hackaton-Internacional/Equipo-11-ChocoByte) |
+| <img src="assets/lineas/h.svg" height="20" alt="H"> | **TuristicApp** | Android tourism app with Google Maps and Firebase (my first hackathon) | [Code](https://github.com/Jairo-Andres/Entrega02_Hackaton) |
+
+**Games**, built from scratch for the browser: <img src="assets/lineas/f.svg" height="18" alt="F"> [Atínele](https://atinele.vercel.app/) (a Colombian daily word game with six modes), <img src="assets/lineas/g.svg" height="18" alt="G"> [La mina sin fondo](https://mina-sin-fondo.vercel.app/) (mining tycoon and 2–4 player online races) and <img src="assets/lineas/3d.svg" height="18" alt="3D"> [TrailMates](https://trailmates-beta.vercel.app/) (co-op 3D off-road, beta).
+
+Let's talk on [LinkedIn](https://www.linkedin.com/in/jairo-andres31-analyst/) · see everything in my [portfolio](https://web-portal-eight-tau.vercel.app).
+
+</details>
 
 ---
 
-## 🛒 MiTiendaW · portafolio full-stack
-
-[**MiTiendaW**](https://github.com/Jairo-Andres/catalogo-whatsapp) · Plataforma donde un emprendimiento crea su catálogo con link propio y recibe los pedidos armados en WhatsApp. El cliente no se registra ni paga en la web. [Ver demo](https://catalogo-whatsapp-sandy.vercel.app)
-
-Tiene tres roles (cliente, vendedor y administrador), y el foco estuvo en la seguridad: está en la base de datos con RLS, de modo que un vendedor no puede leer ni cambiar nada de otro. Lo probé con 42 pruebas sobre la base y 10 por la API real, más 9 pruebas E2E con Playwright y revisión de accesibilidad con axe (WCAG 2.2 A/AA, 0 incumplimientos). Todo corre en GitHub Actions.
-
-**Stack:** Next.js · TypeScript · Supabase (Postgres, Auth, Storage) · Tailwind · Vercel
-
----
-
-## 🧪 QA Automation Portfolio
-
-[**qa-automation-portfolio**](https://github.com/Jairo-Andres/qa-automation-portfolio) · Pruebas E2E de una tienda online con **Playwright** y pruebas de una API REST con **Postman**, que se ejecutan solas en cada push con GitHub Actions.
-
-Lo más interesante fue lo que no estaba planeado: la API tenía [bugs reales que documenté](https://github.com/Jairo-Andres/qa-automation-portfolio/blob/main/docs/BUGS.md), y un fallo intermitente en CI resultó ser el servidor reiniciándose en mitad de las pruebas.
-
----
-
-## 📊 Datos
-
-La otra mitad de lo que me interesa: convertir datos en decisiones. Hice el énfasis de la carrera en **bases de datos y visualización**, y lo aplico en lo que construyo:
-
-- En **MEDIX**, medir la latencia del reconocimiento de voz y evaluar la IA con una matriz de confusión fue lo que nos dijo qué mejorar, más allá de "parece que funciona".
-- En el **[Semillero de Producción y Logística](https://github.com/Jairo-Andres/Semillero)** desarrollé la lógica de programación de la producción y analicé los resultados para apoyar decisiones de planta.
-
-Herramientas: Python (pandas), R, Power BI y SQL.
-
----
-
-## 🛠️ Con qué trabajo
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat)
-![Pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![Bruno](https://img.shields.io/badge/Bruno-F4AA41?style=flat&logo=bruno&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
----
-
-📫 Hablemos en [LinkedIn](https://www.linkedin.com/in/jairo-andres31-analyst/)
+<p align="center">
+  📫 Hablemos en <a href="https://www.linkedin.com/in/jairo-andres31-analyst/">LinkedIn</a> · Todo en mi <a href="https://web-portal-eight-tau.vercel.app">portafolio</a>
+</p>

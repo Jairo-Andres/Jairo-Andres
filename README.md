@@ -15,7 +15,13 @@
 
 Estudiante de último semestre de **Ingeniería de Sistemas** en la Pontificia Universidad Javeriana (Bogotá). Busco mi primer rol junior como **desarrollador Full-Stack, QA Automation o Analista de Datos**.
 
-Para mí son partes de un mismo ciclo: **construir** el producto completo (base de datos, API e interfaz), **probarlo** para saber que funciona bien de verdad, no solo en el caso feliz, y **analizar** los datos para entender cómo se usa y qué mejorar. Por eso cada proyecto de abajo es una línea de metro, con su letra y su color.
+Me gusta trabajar en las tres partes de un software:
+
+- **Construirlo:** hago aplicaciones web completas, desde la base de datos hasta la pantalla que ve el usuario.
+- **Probarlo:** escribo pruebas automáticas para comprobar que funciona bien y no se rompe.
+- **Analizar sus datos:** los convierto en tableros y cifras que ayudan a decidir qué mejorar.
+
+Abajo están mis proyectos. Cada uno lleva una etiqueta de color con una letra (por ejemplo <img src="assets/lineas/q.svg" height="16" alt="Q"> para QA) que indica a qué área pertenece.
 
 > 🇬🇧 *English version at the end of the page.*
 
@@ -235,7 +241,13 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 
 Final-semester **Systems Engineering** student at Pontificia Universidad Javeriana (Bogotá, Colombia), looking for my first junior role as a **Full-Stack Developer, QA Automation Engineer or Data Analyst**.
 
-To me these are one cycle: **build** the whole product (database, API and interface), **test** it to know it really works, not just on the happy path, and **analyze** the data to understand how it is used and what to improve. That is why each project below is a metro line, with its own letter and colour.
+I like working on three parts of software:
+
+- **Building it:** complete web apps, from the database to the screen the user sees.
+- **Testing it:** automated tests that check it works and doesn't break.
+- **Analyzing its data:** dashboards and figures that help decide what to improve.
+
+Each project below has a coloured label with a letter that shows which area it belongs to.
 
 | Line | Project | What it is | Links |
 |:---:|---|---|---|

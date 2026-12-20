@@ -13,15 +13,18 @@
 
 ### Hola, soy Jairo 👋
 
-**Ingeniero de Sistemas** de la Pontificia Universidad Javeriana (Bogotá): terminé todas las materias y estoy a la espera del grado. Busco mi primer rol como **desarrollador Full-Stack, QA Automation o Analista de Datos**, y ya tengo software propio en uso real: un CRM que hoy usan dos escuelas de conducción.
+**Ingeniero de Sistemas** de la Pontificia Universidad Javeriana (Bogotá), con materias terminadas y a la espera del grado. Desarrollo software de punta a punta: desde el diseño de la base de datos y la API hasta la interfaz, las pruebas automáticas y el despliegue en la nube. Busco mi primer rol como **desarrollador Full-Stack, QA Automation o Analista de Datos**.
 
-Me gusta trabajar en las tres partes de un software:
+**En qué puedo aportar**
 
-- **Construirlo:** hago aplicaciones web completas, desde la base de datos hasta la pantalla que ve el usuario.
-- **Probarlo:** escribo pruebas automáticas para comprobar que funciona bien y no se rompe.
-- **Analizar sus datos:** los convierto en tableros y cifras que ayudan a decidir qué mejorar.
+- **Desarrollo full-stack:** aplicaciones web con React, Next.js, FastAPI y Node.js sobre PostgreSQL, con seguridad desde la base de datos, roles y auditoría.
+- **Calidad de software:** pruebas automáticas de interfaz, API, carga y accesibilidad (Playwright, pytest, Postman, k6, axe) integradas en CI con GitHub Actions.
+- **Datos y BI:** procesos ETL con Python, pandas y Apache Airflow, modelos estrella y tableros en Power BI que responden preguntas de negocio.
+- **Automatización e IA:** agentes y asistentes con modelos de lenguaje (LangGraph, RAG, MCP, Gemini), reconocimiento de voz con Whisper y flujos automáticos con n8n y Power Automate.
 
-Abajo están mis proyectos, de los más importantes a los demás. Cada uno lleva una etiqueta de color con una letra (por ejemplo <img src="assets/lineas/q.svg" height="16" alt="Q"> para QA) que indica a qué área pertenece.
+Me importa que el software funcione bien de verdad: lo pruebo, lo mido y documento lo que encuentro.
+
+Abajo están mis proyectos, de los más importantes a los demás. La etiqueta de color de cada uno (por ejemplo <img src="assets/lineas/q.svg" height="16" alt="Q"> para QA) indica a qué área pertenece.
 
 > 🇬🇧 *English version at the end of the page.*
 
@@ -206,7 +209,7 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 
-<img src="assets/lineas/d.svg" height="22" alt="D"> &nbsp;**Datos e IA**
+<img src="assets/lineas/d.svg" height="22" alt="D"> &nbsp;**Datos, IA y automatización**
 
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
@@ -223,6 +226,8 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 ![Transformers](https://img.shields.io/badge/Transformers_(BETO)-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Whisper](https://img.shields.io/badge/faster--whisper-412991?style=flat-square)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-2B2B2B?style=flat-square)
 
 <img src="assets/lineas/q.svg" height="22" alt="Q"> &nbsp;**QA**
 
@@ -262,13 +267,16 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 
 ### Hi, I'm Jairo 👋
 
-**Systems Engineer** from Pontificia Universidad Javeriana (Bogotá, Colombia): I have finished all my coursework and am awaiting my graduation ceremony. I'm looking for my first role as a **Full-Stack Developer, QA Automation Engineer or Data Analyst**, and I already have software in real use: a CRM used daily by two driving schools.
+**Systems Engineer** from Pontificia Universidad Javeriana (Bogotá, Colombia), with all coursework completed and awaiting graduation. I build software end to end: from database and API design to the interface, automated tests and cloud deployment. I'm looking for my first role as a **Full-Stack Developer, QA Automation Engineer or Data Analyst**.
 
-I like working on three parts of software:
+**What I bring**
 
-- **Building it:** complete web apps, from the database to the screen the user sees.
-- **Testing it:** automated tests that check it works and doesn't break.
-- **Analyzing its data:** dashboards and figures that help decide what to improve.
+- **Full-stack development:** web apps with React, Next.js, FastAPI and Node.js on PostgreSQL, with database-level security, roles and audit logs.
+- **Software quality:** automated UI, API, load and accessibility tests (Playwright, pytest, Postman, k6, axe) running in CI with GitHub Actions.
+- **Data and BI:** ETL pipelines with Python, pandas and Apache Airflow, star schemas and Power BI dashboards that answer business questions.
+- **Automation and AI:** LLM agents and assistants (LangGraph, RAG, MCP, Gemini), speech recognition with Whisper and automated workflows with n8n and Power Automate.
+
+I care about software that really works: I test it, measure it and document what I find.
 
 Each project below has a coloured label with a letter that shows which area it belongs to.
 

@@ -13,7 +13,7 @@
 
 ### Hola, soy Jairo 👋
 
-Estudiante de último semestre de **Ingeniería de Sistemas** en la Pontificia Universidad Javeriana (Bogotá). Busco mi primer rol junior como **desarrollador Full-Stack, QA Automation o Analista de Datos**.
+**Ingeniero de Sistemas** de la Pontificia Universidad Javeriana (Bogotá): terminé todas las materias y estoy a la espera del grado. Busco mi primer rol como **desarrollador Full-Stack, QA Automation o Analista de Datos**, y ya tengo software propio en uso real: un CRM que hoy usan dos escuelas de conducción.
 
 Me gusta trabajar en las tres partes de un software:
 
@@ -21,7 +21,7 @@ Me gusta trabajar en las tres partes de un software:
 - **Probarlo:** escribo pruebas automáticas para comprobar que funciona bien y no se rompe.
 - **Analizar sus datos:** los convierto en tableros y cifras que ayudan a decidir qué mejorar.
 
-Abajo están mis proyectos. Cada uno lleva una etiqueta de color con una letra (por ejemplo <img src="assets/lineas/q.svg" height="16" alt="Q"> para QA) que indica a qué área pertenece.
+Abajo están mis proyectos, de los más importantes a los demás. Cada uno lleva una etiqueta de color con una letra (por ejemplo <img src="assets/lineas/q.svg" height="16" alt="Q"> para QA) que indica a qué área pertenece.
 
 > 🇬🇧 *English version at the end of the page.*
 
@@ -39,30 +39,21 @@ Abajo están mis proyectos. Cada uno lleva una etiqueta de color con una letra (
 <p><a href="https://viasoft-co.pages.dev/">Ver el sitio</a> · <i>repositorio privado</i></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://veta-analitica.vercel.app"><img src="assets/capturas/proyecto-veta.webp" alt="Resumen del visor web de Veta" width="100%"></a>
-<p><img src="assets/lineas/d.svg" height="22" alt="Línea D"> &nbsp;<b>Veta · Analítica comercial</b> · <i>datos</i></p>
-<p>Analítica de punta a punta con datos reales anonimizados de una sala de ventas de piedra en Cartagena: tablero de Power BI de 9 páginas, visor web y un radar de demanda que lee datos públicos del DANE. Encontró, por ejemplo, que 3 asesores concentran el 93,4 % de la venta.</p>
-<p><sub>Python · pandas · Apache Airflow · DuckDB · Power BI · Blazor WebAssembly · pytest · GitHub Actions · Vercel</sub></p>
-<p><a href="https://veta-analitica.vercel.app">Ver la demo</a> · <a href="https://veta-analitica.vercel.app/powerbi">Tablero Power BI</a> · <a href="https://github.com/Jairo-Andres/veta-analitica-comercial">Código</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://medix-ia-demo.vercel.app/"><img src="assets/capturas/proyecto-medix.webp" alt="Captura de la demo de Medix" width="100%"></a>
 <p><img src="assets/lineas/m.svg" height="22" alt="Línea M"> &nbsp;<b>Medix</b> · <i>trabajo de grado, Mención de Honor</i></p>
 <p>Citas médicas por voz con IA: el paciente habla con una app Android, el backend transcribe el audio, entiende qué quiere y reserva contra agendas de IPS simuladas con <b>HL7 FHIR R4</b>. Equipo de cuatro personas.</p>
 <p><sub>Kotlin · FastAPI · faster-whisper · BETO · NATS · Supabase · Next.js · Docker · pytest · Locust</sub></p>
 <p><a href="https://medix-ia-demo.vercel.app/">Probar la demo</a> · <a href="https://github.com/orgs/G11-Medix/repositories">Repositorios</a></p>
 </td>
-<td width="50%" valign="top">
-<a href="https://finanzas-whatsapp-ia.onrender.com/demo"><img src="assets/capturas/proyecto-lucas.webp" alt="Captura de Lucas AI" width="100%"></a>
-<p><img src="assets/lineas/ia.svg" height="22" alt="Línea IA"> &nbsp;<b>Lucas AI · WhatsApp Finance</b></p>
-<p>Bot de WhatsApp para registrar gastos escribiendo como a un amigo: <i>«pagué 45 lucas de taxi»</i>. Entiende notas de voz y fotos de recibos, lleva presupuestos y responde dudas de finanzas citando la fuente.</p>
-<p><sub>FastAPI · LangGraph · RAG con pgvector · Gemini · MCP · n8n · pytest · Docker</sub></p>
-<p><a href="https://finanzas-whatsapp-ia.onrender.com/demo">Probar la demo</a> · <a href="https://github.com/Jairo-Andres/Lucas-ai-whatsapp-finance">Código</a></p>
-</td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://veta-analitica.vercel.app"><img src="assets/capturas/proyecto-veta.webp" alt="Resumen del visor web de Veta" width="100%"></a>
+<p><img src="assets/lineas/d.svg" height="22" alt="Línea D"> &nbsp;<b>Veta · Analítica comercial</b> · <i>datos</i></p>
+<p>Analítica de punta a punta con datos reales anonimizados de una sala de ventas de piedra en Cartagena: tablero de Power BI de 9 páginas, visor web y un radar de demanda que lee datos públicos del DANE. Encontró, por ejemplo, que 3 asesores concentran el 93,4 % de la venta.</p>
+<p><sub>Python · pandas · Apache Airflow · DuckDB · Power BI · Blazor WebAssembly · pytest · GitHub Actions · Vercel</sub></p>
+<p><a href="https://veta-analitica.vercel.app">Ver la demo</a> · <a href="https://veta-analitica.vercel.app/powerbi">Tablero Power BI</a> · <a href="https://github.com/Jairo-Andres/veta-analitica-comercial">Código</a></p>
+</td>
 <td width="50%" valign="top">
 <a href="https://catalogo-whatsapp-sandy.vercel.app/"><img src="assets/capturas/proyecto-mitiendaw.webp" alt="Captura de MiTiendaW" width="100%"></a>
 <p><img src="assets/lineas/bq.svg" height="22" alt="Línea BQ"> &nbsp;<b>MiTiendaW</b> · <i>full-stack</i></p>
@@ -70,12 +61,37 @@ Abajo están mis proyectos. Cada uno lleva una etiqueta de color con una letra (
 <p><sub>Next.js · TypeScript · Supabase · Tailwind · Zod · Vitest · Playwright + axe · GitHub Actions</sub></p>
 <p><a href="https://catalogo-whatsapp-sandy.vercel.app/">Abrir MiTiendaW</a> · <a href="https://github.com/Jairo-Andres/catalogo-whatsapp">Código</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<a href="https://bitajon-demo.vercel.app/"><img src="assets/capturas/proyecto-bitajon.webp" alt="Logo de Bitajón Stellar" width="100%"></a>
-<p><img src="assets/lineas/w3.svg" height="22" alt="Línea W3"> &nbsp;<b>Bitajón Stellar</b> · <i>en equipo</i></p>
-<p>Donaciones para fundaciones con trazabilidad en Stellar: el dinero queda en custodia en un contrato inteligente y se libera por hitos. Yo construí la aplicación web y su conexión con Supabase.</p>
-<p><sub>React · TypeScript · Vite · Stellar SDK · Soroban · Supabase · TanStack Query · Vercel</sub></p>
-<p><a href="https://bitajon-demo.vercel.app/">Probar la demo</a> · <a href="https://github.com/Bitajon/bitajon-stellar">Código</a></p>
+<a href="https://finanzas-whatsapp-ia.onrender.com/demo"><img src="assets/capturas/proyecto-lucas.webp" alt="Captura de Lucas AI" width="100%"></a>
+<p><img src="assets/lineas/ia.svg" height="22" alt="Línea IA"> &nbsp;<b>Lucas AI · WhatsApp Finance</b></p>
+<p>Bot de WhatsApp para registrar gastos escribiendo como a un amigo: <i>«pagué 45 lucas de taxi»</i>. Entiende notas de voz y fotos de recibos, lleva presupuestos y responde dudas de finanzas citando la fuente.</p>
+<p><sub>FastAPI · LangGraph · RAG con pgvector · Gemini · MCP · n8n · pytest · Docker</sub></p>
+<p><a href="https://finanzas-whatsapp-ia.onrender.com/demo">Probar la demo</a> · <a href="https://github.com/Jairo-Andres/Lucas-ai-whatsapp-finance">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://jairo-andres.github.io/qa-automation-portfolio/"><img src="assets/capturas/proyecto-qa-automation.webp" alt="Captura del QA Automation Portfolio" width="100%"></a>
+<p><img src="assets/lineas/q.svg" height="22" alt="Línea Q"> &nbsp;<b>QA Automation Portfolio</b></p>
+<p>Pruebas de UI (Playwright y Selenium), API (REST Assured y Postman), rendimiento (k6) y accesibilidad (axe) en GitHub Actions con reporte de Allure. Si un test falla, el pipeline crea el bug en Jira. Encontré y documenté 7 bugs.</p>
+<p><sub>Python · Playwright · pytest · Java · Selenium · REST Assured · Postman · k6 · Allure · Jira</sub></p>
+<p><a href="https://jairo-andres.github.io/qa-automation-portfolio/">Reporte de Allure</a> · <a href="https://github.com/Jairo-Andres/qa-automation-portfolio">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://radar-gov-co.vercel.app/"><img src="assets/capturas/proyecto-radar.webp" alt="Captura del Radar .gov.co" width="100%"></a>
+<p><img src="assets/lineas/q.svg" height="22" alt="Línea Q"> &nbsp;<b>Radar .gov.co</b> · <i>QA</i></p>
+<p>Auditoría semanal y automática de 61 portales públicos colombianos: accesibilidad (WCAG 2.1 AA), móvil y rendimiento, publicada como ranking. Solo tráfico de visitante normal y respetando robots.txt.</p>
+<p><sub>Python · Playwright · axe-core · Lighthouse · pytest · GitHub Actions</sub></p>
+<p><a href="https://radar-gov-co.vercel.app/">Ver el radar</a> · <a href="https://github.com/Jairo-Andres/radar-gov-co">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://datos-abiertos-citas-api.onrender.com/docs"><img src="assets/capturas/proyecto-api.svg" alt="Ejemplo de consulta a la API de oportunidad de citas" width="100%"></a>
+<p><img src="assets/lineas/b.svg" height="22" alt="Línea B"> &nbsp;<b>API de oportunidad de citas</b> · <i>backend</i></p>
+<p>Un ETL en pandas descarga, limpia y unifica lo que varios hospitales publican en datos.gov.co (más el archivo Clicsalud 2016–2021), y una API REST lo sirve. Alimenta a La sala de espera.</p>
+<p><sub>FastAPI · PostgreSQL · Supabase · pandas · Docker · pytest · GitHub Actions · Render</sub></p>
+<p><a href="https://datos-abiertos-citas-api.onrender.com/docs">Documentación</a> · <a href="https://github.com/Jairo-Andres/datos-abiertos-citas-api">Código</a></p>
 </td>
 </tr>
 <tr>
@@ -87,27 +103,11 @@ Abajo están mis proyectos. Cada uno lleva una etiqueta de color con una letra (
 <p><a href="https://sala-de-espera-bice.vercel.app/">Entrar a la sala</a> · <a href="https://github.com/Jairo-Andres/sala-de-espera">Código</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://radar-gov-co.vercel.app/"><img src="assets/capturas/proyecto-radar.webp" alt="Captura del Radar .gov.co" width="100%"></a>
-<p><img src="assets/lineas/q.svg" height="22" alt="Línea Q"> &nbsp;<b>Radar .gov.co</b> · <i>QA</i></p>
-<p>Auditoría semanal y automática de 61 portales públicos colombianos: accesibilidad (WCAG 2.1 AA), móvil y rendimiento, publicada como ranking. Solo tráfico de visitante normal y respetando robots.txt.</p>
-<p><sub>Python · Playwright · axe-core · Lighthouse · pytest · GitHub Actions</sub></p>
-<p><a href="https://radar-gov-co.vercel.app/">Ver el radar</a> · <a href="https://github.com/Jairo-Andres/radar-gov-co">Código</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://datos-abiertos-citas-api.onrender.com/docs"><img src="assets/capturas/proyecto-api.svg" alt="Ejemplo de consulta a la API de oportunidad de citas" width="100%"></a>
-<p><img src="assets/lineas/b.svg" height="22" alt="Línea B"> &nbsp;<b>API de oportunidad de citas</b> · <i>backend</i></p>
-<p>Un ETL en pandas descarga, limpia y unifica lo que varios hospitales publican en datos.gov.co (más el archivo Clicsalud 2016–2021), y una API REST lo sirve. Alimenta a La sala de espera.</p>
-<p><sub>FastAPI · PostgreSQL · Supabase · pandas · Docker · pytest · GitHub Actions · Render</sub></p>
-<p><a href="https://datos-abiertos-citas-api.onrender.com/docs">Documentación</a> · <a href="https://github.com/Jairo-Andres/datos-abiertos-citas-api">Código</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://jairo-andres.github.io/qa-automation-portfolio/"><img src="assets/capturas/proyecto-qa-automation.webp" alt="Captura del QA Automation Portfolio" width="100%"></a>
-<p><img src="assets/lineas/q.svg" height="22" alt="Línea Q"> &nbsp;<b>QA Automation Portfolio</b></p>
-<p>Pruebas de UI (Playwright y Selenium), API (REST Assured y Postman), rendimiento (k6) y accesibilidad (axe) en GitHub Actions con reporte de Allure. Si un test falla, el pipeline crea el bug en Jira. Encontré y documenté 7 bugs.</p>
-<p><sub>Python · Playwright · pytest · Java · Selenium · REST Assured · Postman · k6 · Allure · Jira</sub></p>
-<p><a href="https://jairo-andres.github.io/qa-automation-portfolio/">Reporte de Allure</a> · <a href="https://github.com/Jairo-Andres/qa-automation-portfolio">Código</a></p>
+<a href="https://bitajon-demo.vercel.app/"><img src="assets/capturas/proyecto-bitajon.webp" alt="Logo de Bitajón Stellar" width="100%"></a>
+<p><img src="assets/lineas/w3.svg" height="22" alt="Línea W3"> &nbsp;<b>Bitajón Stellar</b> · <i>en equipo</i></p>
+<p>Donaciones para fundaciones con trazabilidad en Stellar: el dinero queda en custodia en un contrato inteligente y se libera por hitos. Yo construí la aplicación web y su conexión con Supabase.</p>
+<p><sub>React · TypeScript · Vite · Stellar SDK · Soroban · Supabase · TanStack Query · Vercel</sub></p>
+<p><a href="https://bitajon-demo.vercel.app/">Probar la demo</a> · <a href="https://github.com/Bitajon/bitajon-stellar">Código</a></p>
 </td>
 </tr>
 </table>
@@ -262,7 +262,7 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 
 ### Hi, I'm Jairo 👋
 
-Final-semester **Systems Engineering** student at Pontificia Universidad Javeriana (Bogotá, Colombia), looking for my first junior role as a **Full-Stack Developer, QA Automation Engineer or Data Analyst**.
+**Systems Engineer** from Pontificia Universidad Javeriana (Bogotá, Colombia): I have finished all my coursework and am awaiting my graduation ceremony. I'm looking for my first role as a **Full-Stack Developer, QA Automation Engineer or Data Analyst**, and I already have software in real use: a CRM used daily by two driving schools.
 
 I like working on three parts of software:
 
@@ -275,15 +275,15 @@ Each project below has a coloured label with a letter that shows which area it b
 | Line | Project | What it is | Links |
 |:---:|---|---|---|
 | <img src="assets/lineas/v.svg" height="20" alt="V"> | **VIASoft-CO** | CRM for Colombian driving schools, **used daily by two real schools**: enrollment, conflict-free scheduling, payments, instructors, vehicles, PDF documents and a student portal. Multi-school, role permissions and full audit log. Team of two; private code | [Site](https://viasoft-co.pages.dev/) |
-| <img src="assets/lineas/d.svg" height="20" alt="D"> | **Veta · Sales analytics** | End-to-end analytics on real, anonymized sales data: 9-page Power BI dashboard, Blazor web viewer and a demand radar fed by public data (Airflow, DuckDB) | [Demo](https://veta-analitica.vercel.app) · [Code](https://github.com/Jairo-Andres/veta-analitica-comercial) |
 | <img src="assets/lineas/m.svg" height="20" alt="M"> | **Medix** | Voice-based medical appointments with AI: Android app, speech-to-text, intent detection and booking against simulated clinic schedules using HL7 FHIR R4. Capstone project (team of four), awarded an Honorable Mention | [Demo](https://medix-ia-demo.vercel.app/) · [Repos](https://github.com/orgs/G11-Medix/repositories) |
-| <img src="assets/lineas/ia.svg" height="20" alt="IA"> | **Lucas AI · WhatsApp Finance** | WhatsApp bot to log expenses in plain Colombian Spanish, with voice notes, receipt photos, budgets and sourced answers (LangGraph, RAG, MCP) | [Demo](https://finanzas-whatsapp-ia.onrender.com/demo) · [Code](https://github.com/Jairo-Andres/Lucas-ai-whatsapp-finance) |
+| <img src="assets/lineas/d.svg" height="20" alt="D"> | **Veta · Sales analytics** | End-to-end analytics on real, anonymized sales data: 9-page Power BI dashboard, Blazor web viewer and a demand radar fed by public data (Airflow, DuckDB) | [Demo](https://veta-analitica.vercel.app) · [Code](https://github.com/Jairo-Andres/veta-analitica-comercial) |
 | <img src="assets/lineas/bq.svg" height="20" alt="BQ"> | **MiTiendaW** | Online catalogs that send ready-made orders to WhatsApp. Database-level security (RLS on every table) with 42 tests that try to break it | [App](https://catalogo-whatsapp-sandy.vercel.app/) · [Code](https://github.com/Jairo-Andres/catalogo-whatsapp) |
-| <img src="assets/lineas/w3.svg" height="20" alt="W3"> | **Bitajón Stellar** | Traceable donations on the Stellar blockchain, released by milestones. Team project; I built the web app and its Supabase integration | [Demo](https://bitajon-demo.vercel.app/) · [Code](https://github.com/Bitajon/bitajon-stellar) |
-| <img src="assets/lineas/d.svg" height="20" alt="D"> | **La sala de espera** | Dashboard of how many days patients wait for a medical appointment, based on what each hospital publishes | [Dashboard](https://sala-de-espera-bice.vercel.app/) · [Code](https://github.com/Jairo-Andres/sala-de-espera) |
-| <img src="assets/lineas/b.svg" height="20" alt="B"> | **Appointment wait-time API** | pandas ETL that unifies Colombian open hospital data, served by a FastAPI REST API | [Docs](https://datos-abiertos-citas-api.onrender.com/docs) · [Code](https://github.com/Jairo-Andres/datos-abiertos-citas-api) |
-| <img src="assets/lineas/q.svg" height="20" alt="Q"> | **Radar .gov.co** | Weekly automated audit of 61 Colombian public websites: accessibility, mobile and performance. Normal visitor traffic only | [Radar](https://radar-gov-co.vercel.app/) · [Code](https://github.com/Jairo-Andres/radar-gov-co) |
+| <img src="assets/lineas/ia.svg" height="20" alt="IA"> | **Lucas AI · WhatsApp Finance** | WhatsApp bot to log expenses in plain Colombian Spanish, with voice notes, receipt photos, budgets and sourced answers (LangGraph, RAG, MCP) | [Demo](https://finanzas-whatsapp-ia.onrender.com/demo) · [Code](https://github.com/Jairo-Andres/Lucas-ai-whatsapp-finance) |
 | <img src="assets/lineas/q.svg" height="20" alt="Q"> | **QA Automation Portfolio** | UI, API, performance and accessibility tests in CI with Allure reports; failing tests open Jira bugs. 7 real bugs documented | [Allure](https://jairo-andres.github.io/qa-automation-portfolio/) · [Code](https://github.com/Jairo-Andres/qa-automation-portfolio) |
+| <img src="assets/lineas/q.svg" height="20" alt="Q"> | **Radar .gov.co** | Weekly automated audit of 61 Colombian public websites: accessibility, mobile and performance. Normal visitor traffic only | [Radar](https://radar-gov-co.vercel.app/) · [Code](https://github.com/Jairo-Andres/radar-gov-co) |
+| <img src="assets/lineas/b.svg" height="20" alt="B"> | **Appointment wait-time API** | pandas ETL that unifies Colombian open hospital data, served by a FastAPI REST API | [Docs](https://datos-abiertos-citas-api.onrender.com/docs) · [Code](https://github.com/Jairo-Andres/datos-abiertos-citas-api) |
+| <img src="assets/lineas/d.svg" height="20" alt="D"> | **La sala de espera** | Dashboard of how many days patients wait for a medical appointment, based on what each hospital publishes | [Dashboard](https://sala-de-espera-bice.vercel.app/) · [Code](https://github.com/Jairo-Andres/sala-de-espera) |
+| <img src="assets/lineas/w3.svg" height="20" alt="W3"> | **Bitajón Stellar** | Traceable donations on the Stellar blockchain, released by milestones. Team project; I built the web app and its Supabase integration | [Demo](https://bitajon-demo.vercel.app/) · [Code](https://github.com/Bitajon/bitajon-stellar) |
 | <img src="assets/lineas/b.svg" height="20" alt="B"> | **personapi-dotnet** | ASP.NET Core 8 REST API with EF Core, SQL Server, Swagger and Docker | [Code](https://github.com/Jairo-Andres/personapi-dotnet) |
 | <img src="assets/lineas/h.svg" height="20" alt="H"> | **ChocoByte** | Coffee and cocoa store with Solana traceability (hackathon, team of nine; IT management) | [Code](https://github.com/Segunda-Hackaton-Internacional/Equipo-11-ChocoByte) |
 | <img src="assets/lineas/h.svg" height="20" alt="H"> | **TuristicApp** | Android tourism app with Google Maps and Firebase (my first hackathon) | [Code](https://github.com/Jairo-Andres/Entrega02_Hackaton) |

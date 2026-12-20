@@ -32,6 +32,22 @@ Abajo están mis proyectos. Cada uno lleva una etiqueta de color con una letra (
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://viasoft-co.pages.dev/"><img src="assets/capturas/proyecto-viasoft.webp" alt="Página de inicio de VIASoft-CO" width="100%"></a>
+<p><img src="assets/lineas/v.svg" height="22" alt="Línea V"> &nbsp;<b>VIASoft-CO</b> · <i>en uso real</i></p>
+<p>CRM para escuelas de conducción de Colombia, que <b>una escuela ya usa en su día a día</b>: matrícula, agenda sin cruces, pagos, multas, instructores, vehículos, documentos en PDF y portal del estudiante. Varias escuelas y sedes en la misma base, con permisos por rol y auditoría de cada cambio. En equipo de dos; el código es privado.</p>
+<p><sub>React 19 · TypeScript · Node.js · Express 5 · Zod · PostgreSQL · Supabase (RLS) · Vitest · Supertest · Playwright · Cloudflare Pages · Render</sub></p>
+<p><a href="https://viasoft-co.pages.dev/">Ver el sitio</a> · <i>repositorio privado</i></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://veta-analitica.vercel.app"><img src="assets/capturas/proyecto-veta.webp" alt="Resumen del visor web de Veta" width="100%"></a>
+<p><img src="assets/lineas/d.svg" height="22" alt="Línea D"> &nbsp;<b>Veta · Analítica comercial</b> · <i>datos</i></p>
+<p>Analítica de punta a punta con datos reales anonimizados de una sala de ventas de piedra en Cartagena: tablero de Power BI de 9 páginas, visor web y un radar de demanda que lee datos públicos del DANE. Encontró, por ejemplo, que 3 asesores concentran el 93,4 % de la venta.</p>
+<p><sub>Python · pandas · Apache Airflow · DuckDB · Power BI · Blazor WebAssembly · pytest · GitHub Actions · Vercel</sub></p>
+<p><a href="https://veta-analitica.vercel.app">Ver la demo</a> · <a href="https://veta-analitica.vercel.app/powerbi">Tablero Power BI</a> · <a href="https://github.com/Jairo-Andres/veta-analitica-comercial">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://medix-ia-demo.vercel.app/"><img src="assets/capturas/proyecto-medix.webp" alt="Captura de la demo de Medix" width="100%"></a>
 <p><img src="assets/lineas/m.svg" height="22" alt="Línea M"> &nbsp;<b>Medix</b> · <i>trabajo de grado, Mención de Honor</i></p>
 <p>Citas médicas por voz con IA: el paciente habla con una app Android, el backend transcribe el audio, entiende qué quiere y reserva contra agendas de IPS simuladas con <b>HL7 FHIR R4</b>. Equipo de cuatro personas.</p>
@@ -170,6 +186,7 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![.NET](https://img.shields.io/badge/ASP.NET_Core_8-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -177,8 +194,9 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor_WebAssembly-512BD4?style=flat-square&logo=blazor&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B1120?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -192,7 +210,9 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
+![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power_BI_·_DAX-F2C811?style=flat-square&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
@@ -209,6 +229,7 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 ![Playwright](https://img.shields.io/badge/Playwright_(POM)-2EAD33?style=flat-square)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Supertest](https://img.shields.io/badge/Supertest-2B2B2B?style=flat-square)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman_·_Newman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Bruno](https://img.shields.io/badge/Bruno-F4AA41?style=flat-square&logo=bruno&logoColor=black)
@@ -226,6 +247,8 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
+![UptimeRobot](https://img.shields.io/badge/UptimeRobot-3BD671?style=flat-square&logo=uptimerobot&logoColor=white)
 ![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git_con_PR_y_code_review-F05032?style=flat-square&logo=git&logoColor=white)
@@ -251,6 +274,8 @@ Each project below has a coloured label with a letter that shows which area it b
 
 | Line | Project | What it is | Links |
 |:---:|---|---|---|
+| <img src="assets/lineas/v.svg" height="20" alt="V"> | **VIASoft-CO** | CRM for Colombian driving schools, **used daily by a real school**: enrollment, conflict-free scheduling, payments, instructors, vehicles, PDF documents and a student portal. Multi-school, role permissions and full audit log. Team of two; private code | [Site](https://viasoft-co.pages.dev/) |
+| <img src="assets/lineas/d.svg" height="20" alt="D"> | **Veta · Sales analytics** | End-to-end analytics on real, anonymized sales data: 9-page Power BI dashboard, Blazor web viewer and a demand radar fed by public data (Airflow, DuckDB) | [Demo](https://veta-analitica.vercel.app) · [Code](https://github.com/Jairo-Andres/veta-analitica-comercial) |
 | <img src="assets/lineas/m.svg" height="20" alt="M"> | **Medix** | Voice-based medical appointments with AI: Android app, speech-to-text, intent detection and booking against simulated clinic schedules using HL7 FHIR R4. Capstone project (team of four), awarded an Honorable Mention | [Demo](https://medix-ia-demo.vercel.app/) · [Repos](https://github.com/orgs/G11-Medix/repositories) |
 | <img src="assets/lineas/ia.svg" height="20" alt="IA"> | **Lucas AI · WhatsApp Finance** | WhatsApp bot to log expenses in plain Colombian Spanish, with voice notes, receipt photos, budgets and sourced answers (LangGraph, RAG, MCP) | [Demo](https://finanzas-whatsapp-ia.onrender.com/demo) · [Code](https://github.com/Jairo-Andres/Lucas-ai-whatsapp-finance) |
 | <img src="assets/lineas/bq.svg" height="20" alt="BQ"> | **MiTiendaW** | Online catalogs that send ready-made orders to WhatsApp. Database-level security (RLS on every table) with 42 tests that try to break it | [App](https://catalogo-whatsapp-sandy.vercel.app/) · [Code](https://github.com/Jairo-Andres/catalogo-whatsapp) |

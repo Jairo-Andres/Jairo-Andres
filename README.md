@@ -34,7 +34,7 @@ Abajo están mis proyectos. Cada uno lleva una etiqueta de color con una letra (
 <td width="50%" valign="top">
 <a href="https://viasoft-co.pages.dev/"><img src="assets/capturas/proyecto-viasoft.webp" alt="Página de inicio de VIASoft-CO" width="100%"></a>
 <p><img src="assets/lineas/v.svg" height="22" alt="Línea V"> &nbsp;<b>VIASoft-CO</b> · <i>en uso real</i></p>
-<p>CRM para escuelas de conducción de Colombia, que <b>una escuela ya usa en su día a día</b>: matrícula, agenda sin cruces, pagos, multas, instructores, vehículos, documentos en PDF y portal del estudiante. Varias escuelas y sedes en la misma base, con permisos por rol y auditoría de cada cambio. En equipo de dos; el código es privado.</p>
+<p>CRM para escuelas de conducción de Colombia, que <b>ya usan dos escuelas en su día a día</b>: matrícula, agenda sin cruces, pagos, multas, instructores, vehículos, documentos en PDF y portal del estudiante. Varias escuelas y sedes en la misma base, con permisos por rol y auditoría de cada cambio. En equipo de dos; el código es privado.</p>
 <p><sub>React 19 · TypeScript · Node.js · Express 5 · Zod · PostgreSQL · Supabase (RLS) · Vitest · Supertest · Playwright · Cloudflare Pages · Render</sub></p>
 <p><a href="https://viasoft-co.pages.dev/">Ver el sitio</a> · <i>repositorio privado</i></p>
 </td>
@@ -274,7 +274,7 @@ Each project below has a coloured label with a letter that shows which area it b
 
 | Line | Project | What it is | Links |
 |:---:|---|---|---|
-| <img src="assets/lineas/v.svg" height="20" alt="V"> | **VIASoft-CO** | CRM for Colombian driving schools, **used daily by a real school**: enrollment, conflict-free scheduling, payments, instructors, vehicles, PDF documents and a student portal. Multi-school, role permissions and full audit log. Team of two; private code | [Site](https://viasoft-co.pages.dev/) |
+| <img src="assets/lineas/v.svg" height="20" alt="V"> | **VIASoft-CO** | CRM for Colombian driving schools, **used daily by two real schools**: enrollment, conflict-free scheduling, payments, instructors, vehicles, PDF documents and a student portal. Multi-school, role permissions and full audit log. Team of two; private code | [Site](https://viasoft-co.pages.dev/) |
 | <img src="assets/lineas/d.svg" height="20" alt="D"> | **Veta · Sales analytics** | End-to-end analytics on real, anonymized sales data: 9-page Power BI dashboard, Blazor web viewer and a demand radar fed by public data (Airflow, DuckDB) | [Demo](https://veta-analitica.vercel.app) · [Code](https://github.com/Jairo-Andres/veta-analitica-comercial) |
 | <img src="assets/lineas/m.svg" height="20" alt="M"> | **Medix** | Voice-based medical appointments with AI: Android app, speech-to-text, intent detection and booking against simulated clinic schedules using HL7 FHIR R4. Capstone project (team of four), awarded an Honorable Mention | [Demo](https://medix-ia-demo.vercel.app/) · [Repos](https://github.com/orgs/G11-Medix/repositories) |
 | <img src="assets/lineas/ia.svg" height="20" alt="IA"> | **Lucas AI · WhatsApp Finance** | WhatsApp bot to log expenses in plain Colombian Spanish, with voice notes, receipt photos, budgets and sourced answers (LangGraph, RAG, MCP) | [Demo](https://finanzas-whatsapp-ia.onrender.com/demo) · [Code](https://github.com/Jairo-Andres/Lucas-ai-whatsapp-finance) |

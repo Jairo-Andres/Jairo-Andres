@@ -1,4 +1,4 @@
-<a href="https://web-portal-eight-tau.vercel.app">
+<a href="https://portafolio-jairo-sierra.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-oscuro.svg">
     <img alt="Jairo Sierra: Full-stack, Datos e IA y QA. Construir, probar y analizar." src="assets/banner-claro.svg" width="100%">
@@ -6,7 +6,7 @@
 </a>
 
 <p align="center">
-  <a href="https://web-portal-eight-tau.vercel.app"><img alt="Portafolio" src="https://img.shields.io/badge/Portafolio-web--portal-121417?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://portafolio-jairo-sierra.vercel.app"><img alt="Portafolio" src="https://img.shields.io/badge/Portafolio-ver_proyectos-121417?style=for-the-badge&logo=vercel&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/jairo-andres31-analyst/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Hablemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <img alt="Disponible para primer rol junior" src="https://img.shields.io/badge/Disponible-primer_rol_junior-1A7F37?style=for-the-badge">
 </p>
@@ -60,7 +60,7 @@ Abajo están mis proyectos, de los más importantes a los demás. La etiqueta de
 <td width="50%" valign="top">
 <a href="https://catalogo-whatsapp-sandy.vercel.app/"><img src="assets/capturas/proyecto-mitiendaw.webp" alt="Captura de MiTiendaW" width="100%"></a>
 <p><img src="assets/lineas/bq.svg" height="22" alt="Línea BQ"> &nbsp;<b>MiTiendaW</b> · <i>full-stack</i></p>
-<p>Un emprendimiento crea su catálogo con link propio y recibe los pedidos armados en WhatsApp. Seguridad desde la base de datos: cada tienda solo ve lo suyo (RLS en todas las tablas), con 42 pruebas que intentan saltársela.</p>
+<p>Un emprendimiento crea su catálogo con link propio y recibe los pedidos armados en WhatsApp. Seguridad desde la base de datos: cada tienda solo ve lo suyo (RLS en todas las tablas), con 154 pruebas de base de datos y permisos.</p>
 <p><sub>Next.js · TypeScript · Supabase · Tailwind · Zod · Vitest · Playwright + axe · GitHub Actions</sub></p>
 <p><a href="https://catalogo-whatsapp-sandy.vercel.app/">Abrir MiTiendaW</a> · <a href="https://github.com/Jairo-Andres/catalogo-whatsapp">Código</a></p>
 </td>
@@ -76,8 +76,8 @@ Abajo están mis proyectos, de los más importantes a los demás. La etiqueta de
 <td width="50%" valign="top">
 <a href="https://jairo-andres.github.io/qa-automation-portfolio/"><img src="assets/capturas/proyecto-qa-automation.webp" alt="Captura del QA Automation Portfolio" width="100%"></a>
 <p><img src="assets/lineas/q.svg" height="22" alt="Línea Q"> &nbsp;<b>QA Automation Portfolio</b></p>
-<p>Pruebas de UI (Playwright y Selenium), API (REST Assured y Postman), rendimiento (k6) y accesibilidad (axe) en GitHub Actions con reporte de Allure. Si un test falla, el pipeline crea el bug en Jira. Encontré y documenté 7 bugs.</p>
-<p><sub>Python · Playwright · pytest · Java · Selenium · REST Assured · Postman · k6 · Allure · Jira</sub></p>
+<p>Pruebas de web (Playwright, Selenium y Cucumber), móvil (Maestro y Appium), API (REST Assured, Postman y Pact), base de datos, rendimiento, seguridad y accesibilidad, en GitHub Actions y con reporte de Allure. Si una prueba de Selenium falla, el pipeline crea el bug en Jira. Encontré y documenté 20 bugs.</p>
+<p><sub>Python · Java · Playwright · Selenium · Cucumber · Appium · Maestro · REST Assured · Postman · Pact · k6 · OWASP ZAP · Allure · Jira</sub></p>
 <p><a href="https://jairo-andres.github.io/qa-automation-portfolio/">Reporte de Allure</a> · <a href="https://github.com/Jairo-Andres/qa-automation-portfolio">Código</a></p>
 </td>
 </tr>
@@ -113,6 +113,22 @@ Abajo están mis proyectos, de los más importantes a los demás. La etiqueta de
 <p><a href="https://bitajon-demo.vercel.app/">Probar la demo</a> · <a href="https://github.com/Bitajon/bitajon-stellar">Código</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://tamiz-mail-demo.onrender.com"><img src="assets/capturas/proyecto-tamiz.webp" alt="Panel de Tamiz Mail AI con correos inventados" width="100%"></a>
+<p><img src="assets/lineas/ia.svg" height="22" alt="Línea IA"> &nbsp;<b>Tamiz Mail AI</b> · <i>IA y automatización</i></p>
+<p>Ordena Gmail con reglas e IA: etiqueta, archiva lo que no hace falta ver y deja en la bandeja lo dudoso. Detecta los correos sensibles dentro de Google y oculta los datos personales del resto antes de consultar a la IA. Nunca borra y todo se puede deshacer.</p>
+<p><sub>Google Apps Script · FastAPI · PostgreSQL con pgvector · React · scikit-learn · MCP · pytest · Docker</sub></p>
+<p><a href="https://tamiz-mail-demo.onrender.com">Probar la demo</a> · <a href="https://github.com/Jairo-Andres/tamiz-mail-ai">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://personapi-dotnet.azurewebsites.net/PersonaView"><img src="assets/capturas/proyecto-personapi.webp" alt="Lista de personas en personapi-dotnet" width="100%"></a>
+<p><img src="assets/lineas/b.svg" height="22" alt="Línea B"> &nbsp;<b>personapi-dotnet</b> · <i>backend</i></p>
+<p>API REST y páginas web para gestionar personas, estudios, profesiones y teléfonos. Retomé un laboratorio de la universidad como si fuera un proyecto heredado: documenté y corregí sus fallos, lo pasé a .NET 10 y añadí inicio de sesión con roles.</p>
+<p><sub>ASP.NET Core 10 · Entity Framework Core · SQL Server · SQLite · Swagger · Docker · Azure</sub></p>
+<p><a href="https://personapi-dotnet.azurewebsites.net/PersonaView">Probar la demo</a> · <a href="https://github.com/Jairo-Andres/personapi-dotnet">Código</a></p>
+</td>
+</tr>
 </table>
 
 <details>
@@ -146,7 +162,6 @@ Incluye pruebas funcionales con pytest y colecciones de Bruno, **pruebas de carg
 
 | Línea | Proyecto | Qué es |
 |:---:|---|---|
-| <img src="assets/lineas/b.svg" height="20" alt="B"> | [**personapi-dotnet**](https://github.com/Jairo-Andres/personapi-dotnet) | API REST y vistas web en **ASP.NET Core 8** con Entity Framework Core sobre SQL Server, Swagger y Docker |
 | <img src="assets/lineas/h.svg" height="20" alt="H"> | [**ChocoByte**](https://github.com/Segunda-Hackaton-Internacional/Equipo-11-ChocoByte) | Tienda de café y cacao con trazabilidad en Solana. Segunda Hackatón Internacional, equipo de nueve; estuve en gerencia TI |
 | <img src="assets/lineas/h.svg" height="20" alt="H"> | [**TuristicApp**](https://github.com/Jairo-Andres/Entrega02_Hackaton) | App Android de turismo con Google Maps y Firebase, de mi primera hackatón |
 | <img src="assets/lineas/d.svg" height="20" alt="D"> | [**Semillero de Producción y Logística**](https://github.com/Jairo-Andres/Semillero) | Lógica de programación de la producción y análisis de resultados para apoyar decisiones de planta |
@@ -169,13 +184,13 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 <p><img src="assets/lineas/g.svg" height="22" alt="Línea G"> &nbsp;<b><a href="https://mina-sin-fondo.vercel.app/">La mina sin fondo</a></b></p>
 <p>Excava, vende y baja más hondo: un tycoon, carreras de vagonetas y un modo versus para 2 a 4 jugadores en línea.</p>
 <p><sub>TypeScript · Phaser 4 · Supabase Realtime · Vitest + fast-check</sub></p>
-<p><a href="https://mina-sin-fondo.vercel.app/">Jugar</a> · <a href="https://github.com/Jairo-Andres/mina-sin-fondo">Código</a></p>
+<p><a href="https://mina-sin-fondo.vercel.app/">Jugar</a> · <i>repositorio privado</i></p>
 </td>
 <td width="33%" valign="top">
 <p><img src="assets/lineas/3d.svg" height="22" alt="Línea 3D"> &nbsp;<b><a href="https://trailmates-beta.vercel.app/">TrailMates</a></b> <sub>beta</sub></p>
 <p>Off-road cooperativo en 3D para hasta 4 jugadores: empujar, remolcar y cruzar juntos valles, montañas y pantanos.</p>
 <p><sub>TypeScript · Three.js · Rapier (WASM) · Node + ws · Playwright</sub></p>
-<p><a href="https://trailmates-beta.vercel.app/">Probar la beta</a> · <a href="https://github.com/Jairo-Andres/trailmates">Código</a></p>
+<p><a href="https://trailmates-beta.vercel.app/">Probar la beta</a> · <i>repositorio privado</i></p>
 </td>
 </tr>
 </table>
@@ -191,7 +206,7 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![.NET](https://img.shields.io/badge/ASP.NET_Core_8-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/ASP.NET_Core_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -285,25 +300,26 @@ Each project below has a coloured label with a letter that shows which area it b
 | <img src="assets/lineas/v.svg" height="20" alt="V"> | **VIASoft-CO** | CRM for Colombian driving schools, **used daily by two real schools**: enrollment, conflict-free scheduling, payments, instructors, vehicles, PDF documents and a student portal. Multi-school, role permissions and full audit log. Team of two; private code | [Site](https://viasoft-co.pages.dev/) |
 | <img src="assets/lineas/m.svg" height="20" alt="M"> | **Medix** | Voice-based medical appointments with AI: Android app, speech-to-text, intent detection and booking against simulated clinic schedules using HL7 FHIR R4. Capstone project (team of four), awarded an Honorable Mention | [Demo](https://medix-ia-demo.vercel.app/) · [Repos](https://github.com/orgs/G11-Medix/repositories) |
 | <img src="assets/lineas/d.svg" height="20" alt="D"> | **Veta · Sales analytics** | End-to-end analytics on real, anonymized sales data: 9-page Power BI dashboard, Blazor web viewer and a demand radar fed by public data (Airflow, DuckDB) | [Demo](https://veta-analitica.vercel.app) · [Code](https://github.com/Jairo-Andres/veta-analitica-comercial) |
-| <img src="assets/lineas/bq.svg" height="20" alt="BQ"> | **MiTiendaW** | Online catalogs that send ready-made orders to WhatsApp. Database-level security (RLS on every table) with 42 tests that try to break it | [App](https://catalogo-whatsapp-sandy.vercel.app/) · [Code](https://github.com/Jairo-Andres/catalogo-whatsapp) |
+| <img src="assets/lineas/bq.svg" height="20" alt="BQ"> | **MiTiendaW** | Online catalogs that send ready-made orders to WhatsApp. Database-level security (RLS on every table) with 154 database and permission tests | [App](https://catalogo-whatsapp-sandy.vercel.app/) · [Code](https://github.com/Jairo-Andres/catalogo-whatsapp) |
 | <img src="assets/lineas/ia.svg" height="20" alt="IA"> | **Lucas AI · WhatsApp Finance** | WhatsApp bot to log expenses in plain Colombian Spanish, with voice notes, receipt photos, budgets and sourced answers (LangGraph, RAG, MCP) | [Demo](https://finanzas-whatsapp-ia.onrender.com/demo) · [Code](https://github.com/Jairo-Andres/Lucas-ai-whatsapp-finance) |
-| <img src="assets/lineas/q.svg" height="20" alt="Q"> | **QA Automation Portfolio** | UI, API, performance and accessibility tests in CI with Allure reports; failing tests open Jira bugs. 7 real bugs documented | [Allure](https://jairo-andres.github.io/qa-automation-portfolio/) · [Code](https://github.com/Jairo-Andres/qa-automation-portfolio) |
+| <img src="assets/lineas/ia.svg" height="20" alt="IA"> | **Tamiz Mail AI** | Sorts Gmail with rules and AI while sensitive emails stay inside Google. It never deletes and everything can be undone | [Demo](https://tamiz-mail-demo.onrender.com) · [Code](https://github.com/Jairo-Andres/tamiz-mail-ai) |
+| <img src="assets/lineas/q.svg" height="20" alt="Q"> | **QA Automation Portfolio** | Web, mobile, API, database, performance, security and accessibility tests in CI with Allure reports; failing Selenium tests open Jira bugs. 20 bugs documented | [Allure](https://jairo-andres.github.io/qa-automation-portfolio/) · [Code](https://github.com/Jairo-Andres/qa-automation-portfolio) |
 | <img src="assets/lineas/q.svg" height="20" alt="Q"> | **Radar .gov.co** | Weekly automated audit of 61 Colombian public websites: accessibility, mobile and performance. Normal visitor traffic only | [Radar](https://radar-gov-co.vercel.app/) · [Code](https://github.com/Jairo-Andres/radar-gov-co) |
 | <img src="assets/lineas/b.svg" height="20" alt="B"> | **Appointment wait-time API** | pandas ETL that unifies Colombian open hospital data, served by a FastAPI REST API | [Docs](https://datos-abiertos-citas-api.onrender.com/docs) · [Code](https://github.com/Jairo-Andres/datos-abiertos-citas-api) |
 | <img src="assets/lineas/d.svg" height="20" alt="D"> | **La sala de espera** | Dashboard of how many days patients wait for a medical appointment, based on what each hospital publishes | [Dashboard](https://sala-de-espera-bice.vercel.app/) · [Code](https://github.com/Jairo-Andres/sala-de-espera) |
 | <img src="assets/lineas/w3.svg" height="20" alt="W3"> | **Bitajón Stellar** | Traceable donations on the Stellar blockchain, released by milestones. Team project; I built the web app and its Supabase integration | [Demo](https://bitajon-demo.vercel.app/) · [Code](https://github.com/Bitajon/bitajon-stellar) |
-| <img src="assets/lineas/b.svg" height="20" alt="B"> | **personapi-dotnet** | ASP.NET Core 8 REST API with EF Core, SQL Server, Swagger and Docker | [Code](https://github.com/Jairo-Andres/personapi-dotnet) |
+| <img src="assets/lineas/b.svg" height="20" alt="B"> | **personapi-dotnet** | REST API and web pages in ASP.NET Core 10. A university lab I picked up again as a legacy project: bugs documented and fixed, role-based sign-in added | [Demo](https://personapi-dotnet.azurewebsites.net/PersonaView) · [Code](https://github.com/Jairo-Andres/personapi-dotnet) |
 | <img src="assets/lineas/h.svg" height="20" alt="H"> | **ChocoByte** | Coffee and cocoa store with Solana traceability (hackathon, team of nine; IT management) | [Code](https://github.com/Segunda-Hackaton-Internacional/Equipo-11-ChocoByte) |
 | <img src="assets/lineas/h.svg" height="20" alt="H"> | **TuristicApp** | Android tourism app with Google Maps and Firebase (my first hackathon) | [Code](https://github.com/Jairo-Andres/Entrega02_Hackaton) |
 
 **Games**, built from scratch for the browser: <img src="assets/lineas/f.svg" height="18" alt="F"> [Atínele](https://atinele.vercel.app/) (a Colombian daily word game with six modes), <img src="assets/lineas/g.svg" height="18" alt="G"> [La mina sin fondo](https://mina-sin-fondo.vercel.app/) (mining tycoon and 2–4 player online races) and <img src="assets/lineas/3d.svg" height="18" alt="3D"> [TrailMates](https://trailmates-beta.vercel.app/) (co-op 3D off-road, beta).
 
-Let's talk on [LinkedIn](https://www.linkedin.com/in/jairo-andres31-analyst/) · see everything in my [portfolio](https://web-portal-eight-tau.vercel.app).
+Let's talk on [LinkedIn](https://www.linkedin.com/in/jairo-andres31-analyst/) · see everything in my [portfolio](https://portafolio-jairo-sierra.vercel.app).
 
 </details>
 
 ---
 
 <p align="center">
-  📫 Hablemos en <a href="https://www.linkedin.com/in/jairo-andres31-analyst/">LinkedIn</a> · Todo en mi <a href="https://web-portal-eight-tau.vercel.app">portafolio</a>
+  📫 Hablemos en <a href="https://www.linkedin.com/in/jairo-andres31-analyst/">LinkedIn</a> · Todo en mi <a href="https://portafolio-jairo-sierra.vercel.app">portafolio</a>
 </p>

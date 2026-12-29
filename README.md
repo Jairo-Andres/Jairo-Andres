@@ -129,22 +129,6 @@ Abajo están mis proyectos, de los más importantes a los demás. La etiqueta de
 <p><a href="https://personapi-dotnet.azurewebsites.net/app/">Probar la demo</a> · <a href="https://github.com/Jairo-Andres/personapi-dotnet">Código</a></p>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/capturas/proyecto-aurora.webp" alt="Panel de mercado de Aurora AI Trading en modo de simulación" width="100%">
-<p><img src="assets/lineas/ia.svg" height="22" alt="Línea IA"> &nbsp;<b>Aurora AI Trading</b> · <i>IA y backend</i></p>
-<p>Plataforma para investigar trading de criptomonedas <b>sin dinero real</b>: Claude propone, un motor de riesgo con reglas fijas decide y todo corre en simulación o en Binance Demo. Los backtests incluyen comisiones, y documenté que las estrategias probadas no superaron a comprar y mantener.</p>
-<p><sub>Python · FastAPI · SQLAlchemy · Alembic · WebSockets · pandas · SciPy · Claude · MCP · Next.js · TypeScript · PostgreSQL · pytest · Playwright · Docker · Render</sub></p>
-<p><i>Repositorio privado</i></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://radiopolis-prototipo.vercel.app"><img src="assets/capturas/proyecto-radiopolis.webp" alt="Panel de eventos del prototipo para Radiopolis, con datos ficticios" width="100%"></a>
-<p><img src="assets/lineas/fs.svg" height="22" alt="Línea FS"> &nbsp;<b>Radiopolis · Gestión de eventos</b> · <i>prueba técnica</i></p>
-<p>De la orden de pauta en PDF al evento listo: tareas por área, confirmación de recibido por versión y alertas cuando algo cambia. Entregué el prototipo navegable, los flujos de n8n y el diseño de la solución. Todos los datos son ficticios.</p>
-<p><sub>React · Vite · n8n · Python · Vercel</sub></p>
-<p><a href="https://radiopolis-prototipo.vercel.app">Probar el prototipo</a> · <a href="https://github.com/Jairo-Andres/radiopolis-prueba">Código</a></p>
-</td>
-</tr>
 </table>
 
 <details>
@@ -180,11 +164,6 @@ Incluye pruebas funcionales con pytest y colecciones de Bruno, **pruebas de carg
 |:---:|---|---|
 | <img src="assets/lineas/h.svg" height="20" alt="H"> | [**ChocoByte**](https://github.com/Segunda-Hackaton-Internacional/Equipo-11-ChocoByte) | Tienda de café y cacao con trazabilidad en Solana. Segunda Hackatón Internacional, equipo de nueve; estuve en gerencia TI |
 | <img src="assets/lineas/h.svg" height="20" alt="H"> | [**TuristicApp**](https://github.com/Jairo-Andres/Entrega02_Hackaton) | App Android de turismo con Google Maps y Firebase, de mi primera hackatón |
-| <img src="assets/lineas/d.svg" height="20" alt="D"> | [**Semillero de Producción y Logística**](https://github.com/Jairo-Andres/Semillero) | Lógica de programación de la producción y análisis de resultados para apoyar decisiones de planta: app de escritorio en Flutter con reglas de despacho, métricas y diagrama de Gantt. Proyecto en equipo |
-| <img src="assets/lineas/b.svg" height="20" alt="B"> | [**PersonApp hexagonal**](https://github.com/Jairo-Andres/Lab2-Servicio-WEB-en-Hexagonal) | Laboratorio de arquitectura hexagonal: un mismo núcleo con API REST y consola, sobre MariaDB o MongoDB. Java, Spring Boot, Swagger y Docker. En pareja |
-| <img src="assets/lineas/fs.svg" height="20" alt="FS"> | **Inventario de celulares** · [backend](https://github.com/Jairo-Andres/parcial-web-celulares-backend) · [frontend](https://github.com/Jairo-Andres/parcial-web-celulares-frontend) | Parcial de desarrollo web: API REST en Java con Spring Boot y PostgreSQL, e interfaz en Angular |
-| <img src="assets/lineas/fs.svg" height="20" alt="FS"> | **Reservas para eventos** · [backend](https://github.com/Jairo-Andres/Taller2_ArquisoftBack) · [frontend](https://github.com/Jairo-Andres/Taller2_ArquisoftFront) | Taller de Arquitectura de Software: servicio SOAP con contrato WSDL en Node.js y Sequelize, e interfaz en Next.js. En pareja |
-| <img src="assets/lineas/x.svg" height="20" alt="+"> | [**Mapa de usuarios disponibles**](https://github.com/Jairo-Andres/Taller3) | App Android en equipo: registro con foto, mapa y lista de personas disponibles en tiempo real. Kotlin, Firebase y Google Maps |
 
 <br>
 
@@ -363,12 +342,8 @@ Each project below has a coloured label with a letter that shows which area it b
 | <img src="assets/lineas/d.svg" height="20" alt="D"> | **La sala de espera** | Dashboard of how many days patients wait for a medical appointment, based on what each hospital publishes, plus the figures reported by three health insurers (EPS) | [Dashboard](https://sala-de-espera-bice.vercel.app/) · [Code](https://github.com/Jairo-Andres/sala-de-espera) |
 | <img src="assets/lineas/w3.svg" height="20" alt="W3"> | **Bitajón Stellar** | Traceable donations on the Stellar blockchain, released by milestones. Team project; I built the web app and its Supabase integration | [Demo](https://bitajon-demo.vercel.app/) · [Code](https://github.com/Bitajon/bitajon-stellar) |
 | <img src="assets/lineas/b.svg" height="20" alt="B"> | **personapi-dotnet** | Full-stack app with an Angular 22 interface, an ASP.NET Core 10 REST API and SQL Server on Azure. A university lab I picked up again as a legacy project: bugs documented and fixed, role-based sign-in and change history added | [Demo](https://personapi-dotnet.azurewebsites.net/app/) · [Code](https://github.com/Jairo-Andres/personapi-dotnet) |
-| <img src="assets/lineas/ia.svg" height="20" alt="IA"> | **Aurora AI Trading** | Crypto trading research platform that uses **no real money**: Claude proposes, a deterministic risk engine decides, and everything runs in simulation or Binance Demo. Backtests include fees, and I documented that the tested strategies did not beat buy and hold | Private code |
-| <img src="assets/lineas/fs.svg" height="20" alt="FS"> | **Radiopolis · Event management** | Technical test: from a PDF advertising order to a ready event, with tasks per area, receipt confirmation and change alerts (React, n8n). Fictional data | [Prototype](https://radiopolis-prototipo.vercel.app) · [Code](https://github.com/Jairo-Andres/radiopolis-prueba) |
 | <img src="assets/lineas/h.svg" height="20" alt="H"> | **ChocoByte** | Coffee and cocoa store with Solana traceability (hackathon, team of nine; IT management) | [Code](https://github.com/Segunda-Hackaton-Internacional/Equipo-11-ChocoByte) |
 | <img src="assets/lineas/h.svg" height="20" alt="H"> | **TuristicApp** | Android tourism app with Google Maps and Firebase (my first hackathon) | [Code](https://github.com/Jairo-Andres/Entrega02_Hackaton) |
-| <img src="assets/lineas/d.svg" height="20" alt="D"> | **Production and Logistics research group** | Flutter desktop app that schedules a plant's production: dispatching rules, metrics and Gantt chart. Team project | [Code](https://github.com/Jairo-Andres/Semillero) |
-| <img src="assets/lineas/b.svg" height="20" alt="B"> | **University labs** | Hexagonal architecture with Spring Boot, MariaDB and MongoDB; phone inventory with Spring Boot and Angular; SOAP event booking with Node.js and Next.js; real-time Android map with Firebase. All but the inventory were pair or team work | [Hexagonal](https://github.com/Jairo-Andres/Lab2-Servicio-WEB-en-Hexagonal) · [Inventory](https://github.com/Jairo-Andres/parcial-web-celulares-backend) · [Booking](https://github.com/Jairo-Andres/Taller2_ArquisoftBack) · [Map](https://github.com/Jairo-Andres/Taller3) |
 
 **Games**, built from scratch for the browser: <img src="assets/lineas/f.svg" height="18" alt="F"> [Atínele](https://atinele.vercel.app/) (a Colombian daily word game with six modes), <img src="assets/lineas/g.svg" height="18" alt="G"> [La mina sin fondo](https://mina-sin-fondo.vercel.app/) (mining tycoon and 2–4 player online races) and <img src="assets/lineas/3d.svg" height="18" alt="3D"> [TrailMates](https://trailmates-beta.vercel.app/) (co-op 3D off-road, beta).
 

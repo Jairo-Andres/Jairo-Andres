@@ -49,6 +49,36 @@ Abajo están mis proyectos, de los más importantes a los demás. La etiqueta de
 <p><a href="https://medix-ia-demo.vercel.app/">Probar la demo</a> · <a href="https://github.com/orgs/G11-Medix/repositories">Repositorios</a></p>
 </td>
 </tr>
+</table>
+
+<details>
+<summary><b>Cómo funciona Medix por dentro</b></summary>
+<br>
+
+```mermaid
+flowchart LR
+    APP["📱 App Android<br/>Kotlin"] -- "texto / voz" --> AI["🤖 IA conversacional<br/>FastAPI · Whisper"]
+    AI --> API["📅 API de citas<br/>FastAPI · Supabase"]
+    APP --> API
+    ADMIN["🖥️ Portal admin<br/>Next.js"] --> API
+    API -- "HL7 FHIR R4" --> IPS["🏥 IPS simulada"]
+    REM["🔔 Recordatorios<br/>Node · Twilio · Firebase"] --> APP
+```
+
+| Servicio | Qué hace |
+|---|---|
+| [medix-app](https://github.com/G11-Medix/medix-app) | App Android: registro, citas, consentimiento y asistente por texto o voz |
+| [medix-ai-api](https://github.com/G11-Medix/medix-ai-api) | Reconocimiento de voz con Whisper, manejo de la conversación y extracción de datos de la cita |
+| [medix-appointments-api](https://github.com/G11-Medix/medix-appointments-api) | API REST de pacientes, citas y catálogos, con auditoría de operaciones |
+| [ips-mock-service](https://github.com/G11-Medix/ips-mock-service) | Simula los sistemas de agenda de las IPS con el estándar **HL7 FHIR R4** |
+| [portal-admin-medix](https://github.com/G11-Medix/portal-admin-medix) | Portal web para supervisar pacientes, citas e integraciones |
+| [medix-reminders-service](https://github.com/G11-Medix/medix-reminders-service) | Recordatorios de citas por SMS y notificaciones push |
+
+Incluye pruebas funcionales con pytest y colecciones de Bruno, **pruebas de carga** y mediciones de latencia del reconocimiento de voz y de precisión de la IA (matriz de confusión).
+
+</details>
+
+<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://veta-analitica.vercel.app"><img src="assets/capturas/proyecto-veta.webp" alt="Resumen del visor web de Veta" width="100%"></a>
@@ -131,33 +161,6 @@ Abajo están mis proyectos, de los más importantes a los demás. La etiqueta de
 </tr>
 </table>
 
-<details>
-<summary><b>Cómo funciona Medix por dentro</b></summary>
-<br>
-
-```mermaid
-flowchart LR
-    APP["📱 App Android<br/>Kotlin"] -- "texto / voz" --> AI["🤖 IA conversacional<br/>FastAPI · Whisper"]
-    AI --> API["📅 API de citas<br/>FastAPI · Supabase"]
-    APP --> API
-    ADMIN["🖥️ Portal admin<br/>Next.js"] --> API
-    API -- "HL7 FHIR R4" --> IPS["🏥 IPS simulada"]
-    REM["🔔 Recordatorios<br/>Node · Twilio · Firebase"] --> APP
-```
-
-| Servicio | Qué hace |
-|---|---|
-| [medix-app](https://github.com/G11-Medix/medix-app) | App Android: registro, citas, consentimiento y asistente por texto o voz |
-| [medix-ai-api](https://github.com/G11-Medix/medix-ai-api) | Reconocimiento de voz con Whisper, manejo de la conversación y extracción de datos de la cita |
-| [medix-appointments-api](https://github.com/G11-Medix/medix-appointments-api) | API REST de pacientes, citas y catálogos, con auditoría de operaciones |
-| [ips-mock-service](https://github.com/G11-Medix/ips-mock-service) | Simula los sistemas de agenda de las IPS con el estándar **HL7 FHIR R4** |
-| [portal-admin-medix](https://github.com/G11-Medix/portal-admin-medix) | Portal web para supervisar pacientes, citas e integraciones |
-| [medix-reminders-service](https://github.com/G11-Medix/medix-reminders-service) | Recordatorios de citas por SMS y notificaciones push |
-
-Incluye pruebas funcionales con pytest y colecciones de Bruno, **pruebas de carga** y mediciones de latencia del reconocimiento de voz y de precisión de la IA (matriz de confusión).
-
-</details>
-
 #### Más estaciones
 
 | Línea | Proyecto | Qué es |
@@ -204,8 +207,11 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -216,10 +222,13 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Blazor](https://img.shields.io/badge/Blazor_WebAssembly-512BD4?style=flat-square&logo=blazor&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B1120?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Phaser](https://img.shields.io/badge/Phaser_4-8A2BE2?style=flat-square)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
@@ -235,8 +244,13 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger_·_OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 ![WebSockets](https://img.shields.io/badge/WebSockets-2B2B2B?style=flat-square)
+![NATS](https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white)
+![HL7 FHIR R4](https://img.shields.io/badge/HL7_FHIR_R4-C8102E?style=flat-square)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square)
+![Wompi](https://img.shields.io/badge/Wompi-2C2A29?style=flat-square)
 ![SOAP](https://img.shields.io/badge/SOAP_·_WSDL-0B5CAD?style=flat-square)
 ![Stellar SDK](https://img.shields.io/badge/Stellar_SDK-000000?style=flat-square&logo=stellar&logoColor=white)
+![Soroban](https://img.shields.io/badge/Soroban-2B2B2B?style=flat-square)
 
 <img src="assets/lineas/d.svg" height="22" alt="D"> &nbsp;**Datos, IA y automatización**
 
@@ -252,6 +266,7 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel_avanzado-217346?style=flat-square)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG_·_pgvector-4169E1?style=flat-square)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
@@ -285,6 +300,7 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
 ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=zap&logoColor=white)
 ![axe-core](https://img.shields.io/badge/axe--core-663399?style=flat-square)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
 ![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=flat-square&logo=lighthouse&logoColor=white)
 ![WCAG](https://img.shields.io/badge/WCAG_2.2-005A9C?style=flat-square)
 ![Allure](https://img.shields.io/badge/Allure_Report-FF6A00?style=flat-square)
@@ -293,8 +309,10 @@ Hechos desde cero para el navegador, con la misma regla que los proyectos: prueb
 <img src="assets/lineas/x.svg" height="22" alt="+"> &nbsp;**Nube, DevOps y forma de trabajo**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+![Application Insights](https://img.shields.io/badge/Application_Insights-0078D4?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
 ![CodeQL](https://img.shields.io/badge/CodeQL-2B2B2B?style=flat-square)

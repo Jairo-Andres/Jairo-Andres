@@ -6,10 +6,12 @@
 </a>
 
 <p align="center">
-  <a href="https://portafolio-jairo-sierra.vercel.app"><img alt="Portafolio" src="https://img.shields.io/badge/Portafolio-ver_proyectos-121417?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/jairo-andres31-analyst/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Hablemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <img alt="Disponible para primer rol junior" src="https://img.shields.io/badge/Disponible-primer_rol_junior-1A7F37?style=for-the-badge">
+  <a href="https://portafolio-jairo-sierra.vercel.app"><img alt="Ver mi portafolio" src="assets/botones/portafolio.svg" height="44"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/jairo-andres31-analyst/"><img alt="Hablemos en LinkedIn" src="assets/botones/linkedin.svg" height="44"></a>
 </p>
+
+<p align="center">🟢 <b>Disponible</b> para mi primer rol junior</p>
 
 ### Hola, soy Jairo 👋
 
@@ -49,10 +51,10 @@ Abajo están mis proyectos, de los más importantes a los demás. La etiqueta de
 <p><a href="https://medix-ia-demo.vercel.app/">Probar la demo</a> · <a href="https://github.com/orgs/G11-Medix/repositories">Repositorios</a></p>
 </td>
 </tr>
-</table>
-
+<tr>
+<td colspan="2">
 <details>
-<summary><b>Cómo funciona Medix por dentro</b></summary>
+<summary><img src="assets/lineas/m.svg" height="18" alt="M"> &nbsp;<b>Medix por dentro</b> · arquitectura, 6 servicios y pruebas <i>(clic para ver)</i></summary>
 <br>
 
 ```mermaid
@@ -77,8 +79,8 @@ flowchart LR
 Incluye pruebas funcionales con pytest y colecciones de Bruno, **pruebas de carga** y mediciones de latencia del reconocimiento de voz y de precisión de la IA (matriz de confusión).
 
 </details>
-
-<table>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://veta-analitica.vercel.app"><img src="assets/capturas/proyecto-veta.webp" alt="Resumen del visor web de Veta" width="100%"></a>
